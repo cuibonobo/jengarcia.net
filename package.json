@@ -1,0 +1,22 @@
+{
+  "name": "jengarcia-net",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Personal resume website for Jen Garcia",
+  "scripts": {
+    "dev": "eleventy --serve",
+    "build": "eleventy",
+    "clean": "rm -rf _site"
+  },
+  "keywords": [
+    "eleventy",
+    "resume",
+    "portfolio"
+  ],
+  "author": "Jen Garcia",
+  "license": "MIT",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.0.0",
+    "@11ty/eleventy-img": "^5.0.0"
+  }
+}

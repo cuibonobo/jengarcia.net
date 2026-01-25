@@ -1,0 +1,22 @@
+<footer class="contact-footer">
+  <section class="contact">
+    <h2>Contact</h2>
+    {% if contact.email %}
+    <p>Email: <a href="mailto:{{ contact.email }}">{{ contact.email }}</a></p>
+    {% endif %}
+
+    {% if contact.social %}
+    <nav class="social-links">
+      {% for link in contact.social %}
+      {% if link.url %}
+      <a href="{{ link.url }}" target="_blank" rel="noopener noreferrer" aria-label="{{ link.name }}" title="{{ link.name }}">
+        {{ link.icon | inlineSvg | safe }}
+      </a>
+      {% endif %}
+      {% endfor %}
+    </nav>
+    {% endif %}
+  </section>
+
+  <p class="copyright">© {{ '' | year }} {{ site.name }}</p>
+</footer>

@@ -1,0 +1,11 @@
+<section class="expertise">
+  <h2>What I Work On</h2>
+  <div class="expertise-grid">
+    {% for item in resume.expertise %}
+    <article class="expertise-card">
+      <h3>{{ item.area }}</h3>
+      <p>{{ item.description }}</p>
+    </article>
+    {% endfor %}
+  </div>
+</section>

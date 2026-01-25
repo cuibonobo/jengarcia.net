@@ -1,0 +1,24 @@
+<section class="experience">
+  <h2>Experience</h2>
+  <div class="timeline">
+    {% for job in resume.experience %}
+    <article class="timeline-item">
+      <div class="timeline-marker"></div>
+      <div class="timeline-content">
+        <h3>{{ job.title }}</h3>
+        <h4>{{ job.company }}</h4>
+        <p class="timeline-date">
+          {{ job.startDate | formatDate }} –
+          {% if job.current %}Present{% else %}{{ job.endDate | formatDate }}{% endif %}
+        </p>
+        <p>{{ job.description }}</p>
+        <ul>
+          {% for highlight in job.highlights %}
+          <li>{{ highlight }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>

@@ -1,0 +1,11 @@
+{
+  "name": "Jen Garcia",
+  "title": "Senior Software Engineer",
+  "tagline": "Systems integration, cross-platform software, and failure analysis",
+  "url": "https://jengarcia.net",
+  "description": "Senior software engineer focused on building, integrating, and stabilizing systems. Expertise in systems integration, cross-platform development, validation, and failure analysis.",
+  "author": {
+    "name": "Jen Garcia",
+    "email": "jen@haverstack.com"
+  }
+}
