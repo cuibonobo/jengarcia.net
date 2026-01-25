@@ -7,6 +7,7 @@ export default function(eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/assets/css");
   eleventyConfig.addPassthroughCopy("src/assets/icons");
   eleventyConfig.addPassthroughCopy("src/assets/js");
+  eleventyConfig.addPassthroughCopy("CNAME");
 
   // Watch CSS files for changes
   eleventyConfig.addWatchTarget("src/assets/css/");
