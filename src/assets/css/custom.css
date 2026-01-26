@@ -1,8 +1,8 @@
 /* Custom CSS Variables */
 :root {
-  --accent-color: #aa3044;
-  --accent-hover: #cc3a52;
-  --accent-focus: rgba(170, 48, 68, 0.125);
+  --accent-color: #fb3333;
+  --accent-hover: #ff5f5f;
+  --accent-focus: #fb333320;
 }
 
 /* Profile Header */
